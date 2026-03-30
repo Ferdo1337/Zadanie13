@@ -1,0 +1,48 @@
+body {
+    font-family: Cambria;
+    text-align: center;
+}
+header, footer {
+    background: rgb(120,0,46);
+    color: White;
+    padding: 5px;
+    font-size: 150%;
+}
+#menu {
+    background: rgb(173,20,87);
+    text-align: left;
+}
+#lewyblok {
+    background: Snow;
+    color: OliveDrab;
+    width: 60%;
+    height: 322px;
+    text-align: left;
+    float: left;
+}
+#prawyblok {
+    background: rgb(173,20,87);
+    width: 40%;
+    height: 322px;
+    float: left;
+}
+#prawyblok img {
+    margin: 40px;
+    padding: 10px;
+}
+#prawyblok img:hover {
+    border: 1px dotted YellowGreen;
+}
+a {
+    padding: 0px 50px;
+    color: YellowGreen;
+}
+table, td {
+    border: 1px solid OliveDrab;
+}
+table {
+    width: 90%;
+}
+footer {
+    clear: both;
+}

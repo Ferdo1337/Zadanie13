@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Stacja paliw</title>
+    <link rel="stylesheet" href="styl2.css">
+</head>
+    <body>
+	    <header>
+	        <h1>Całodobowa stacja paliw</h1>
+	    </header>
+	
+        <div id="menu">
+	        <a href="stacja.html"><img src="home.png"></a>
+	        <a href="obliczenia.html"><img src="znak.png"></a>
+	        <a href="kwerendy.txt">Pobierz dokumenty</a>
+	    </div>
+	
+	    <div id="lewyblok">
+	        <h2>Orientacyjny koszt paliwa</h2>
+
+	        <label for="paliwo">Rodzaj paliwa (1-benzyna, 2-olej napędowy):</label><br>
+	        <input type="number" name="paliwo" id="paliwo"><br>
+
+	        <label for="ilosc">Ile litrów?</label><br>
+	        <input type="number" name="ilosc" id="ilosc"><br>
+
+	        <button type="submit" onclick="oblicz()">OBLICZ</button>
+
+	        <div id="cenapaliwa"></div>
+	    </div>
+
+        <div id="prawyblok">
+	        <img src="samochod.png" alt="samochód">
+	    </div>
+	
+        <footer>
+	        <p>Stronę opracował: 000000</p>
+        </footer>
+
+        <script src="skrypt.js"></script>
+    </body>
+</html>

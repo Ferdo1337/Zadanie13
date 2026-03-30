@@ -1,0 +1,14 @@
+kwerenda 1:
+select marka, rocznik from samochody where kolor = 'niebieski';
+
+kwerenda 2:
+select count(*) from samochody where marka in('Toyota', 'Opel') and stan = 'bardzo dobry';
+
+kwerenda 3:
+update samochody set stan = 'dobry' where rocznik < 2004;
+
+kwerenda 4:
+create user 'jan'@'localhost' identified by 'janKowalski1@';
+
+kwerenda 5:
+grant select, insert, update on samochody.* to 'jan'@'localhost';
